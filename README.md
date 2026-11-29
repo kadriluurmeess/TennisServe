@@ -4,7 +4,7 @@
 
 Meeskond: Kadri Luurmees ja Triin Aabreldaal.
 
-Projekt uurib esimese servi õnnestumisprotsendi ning esimeselt ja teiselt servilt võidetud punktide seost mängu võitmisega. Lisaks võrdleme Kaia Kanepi ja Anett Kontaveidi servinäitajaid ning võiduprotsente sarnase edetabelikohaga mängijatega, arvestades väljakukatet ja vastaste tugevust.
+Projekt uurib esimese servi õnnestumisprotsendi ning esimeselt ja teiselt servilt võidetud punktide seost mängu võitmisega. Lisaks võrdleme Kaia Kanepi ja Anett Kontaveidi servi- ja tõrjenäitajaid ning võiduprotsente sarnase edetabelikohaga mängijatega, arvestades väljakukatet ja vastaste tugevust.
 
 Tahtsime näha, millised servi- ja tõrjenäitajad erinevad võitjatel ja kaotajatel kõige rohkem. Selleks võrdleme ka oma servil ja vastase servil võidetud punktide osakaalu savil, murul ja kõvakattel. Tulemused aitavad treeneril otsustada, mida mängu järel lähemalt vaadata.
 
