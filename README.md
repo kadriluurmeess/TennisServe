@@ -30,6 +30,7 @@ TennisMyLife'i avalikud kasutustingimused lubavad isiklikku, õppe- ja mitteäri
 
 ## Failid
 
+- [Projektijoonised.ipynb](Projektijoonised.ipynb) – postri tabelid ja joonised.
 - `andmete_ulevaade.ipynb` – esmane ülevaade andmetest.
 - `download_data.py` – laadib algandmed kausta `data/raw/`.
 - `requirements.txt` – projekti Pythoni paketid.
@@ -82,3 +83,4 @@ mängijad ja konkreetse sihtmängija vastased tema enda kohtumistes.
 Täiskohandusega võrdluses oli Kanepi võiduprotsent 47,7% vs võrdlusrühma
 45,9% (128 mängu), Kontaveidil 62,4% vs 57,4% (234 mängu). Need erinevused
 kirjeldavad valimit ning sõltuvad edetabelivahemikest ja andmete katvusest.
+
